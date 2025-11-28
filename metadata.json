@@ -1,0 +1,5 @@
+{
+  "name": "NanoTraveler",
+  "description": "A travel experience builder using Gemini Nano Banana (Flash Image) to visualize your journey between two points.",
+  "requestFramePermissions": []
+}
